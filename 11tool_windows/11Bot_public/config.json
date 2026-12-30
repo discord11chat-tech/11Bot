@@ -1,0 +1,31 @@
+{
+  "token": "여기에_디스코드_봇_토큰_붙여넣기",
+
+  "brand": "",
+  "brand_icon": "",
+  "accent": "#5865F2",
+  "status": "",
+
+  "nasa_api_key": "",
+  "seoul_api_key": "",
+
+  "ai_api": {
+    "key": "",
+    "model": "gpt-4o-mini",
+    "base_url": "https://api.openai.com/v1",
+    "max_tokens": 600
+  },
+
+  "oauth": {
+    "client_id": "",
+    "client_secret": "",
+    "redirect_uri": "https://내도메인/oauth/callback",
+    "port": 8080
+  },
+
+  "lua_deobf": {
+    "python": "python3",
+    "luraph_engine": "15",
+    "timeout": 120
+  }
+}
