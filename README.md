@@ -1,4 +1,8 @@
-[11Bot.md](https://github.com/user-attachments/files/37040680/11Bot.md)
+[discord](https://discord.com/users/1571373719325253683)
+
+Did you find an error? Send me a DM!
+discord id:11.11.11.11.11.1
+
 # 11Bot
 
 Discord 서버 운영에 필요한 관리, 조회, 미디어, 웹훅, 커뮤니티, AI 기능을 한곳에 모은 종합 봇입니다. 명령어는 기본적으로 `!명령어` 형식으로 사용하며, 일부 기능은 Discord 슬래시 명령어도 지원합니다.
